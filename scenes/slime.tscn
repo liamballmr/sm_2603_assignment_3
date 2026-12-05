@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://q76tigloqytq"]
+
+[ext_resource type="Script" uid="uid://bebchhc26k7ev" path="res://scripts/slime.gd" id="1_371uh"]
+
+[sub_resource type="QuadMesh" id="QuadMesh_srws1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_371uh"]
+size = Vector2(140, 21)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_p2gj0"]
+size = Vector2(140, 2)
+
+[node name="slime" type="Node2D" unique_id=1206760292]
+script = ExtResource("1_371uh")
+metadata/_edit_group_ = true
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=1990116932]
+modulate = Color(0.2276657, 0.50568473, 0.94790286, 1)
+position = Vector2(70, 10.500001)
+scale = Vector2(139.99998, 21.000002)
+mesh = SubResource("QuadMesh_srws1")
+
+[node name="MeshInstance2D2" type="MeshInstance2D" parent="." unique_id=325854200]
+modulate = Color(1.92523e-06, 0.8519936, 0.39397565, 1)
+position = Vector2(70.00001, 5)
+scale = Vector2(122.499985, 9.75)
+mesh = SubResource("QuadMesh_srws1")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1570460953]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=908072275]
+position = Vector2(70, 10.5)
+shape = SubResource("RectangleShape2D_371uh")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=274477860]
+position = Vector2(70, 12)
+rect = Rect2(-70, -12, 140, 21)
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1276351104]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1924596683]
+position = Vector2(70, -1)
+shape = SubResource("RectangleShape2D_p2gj0")
+
+[connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]

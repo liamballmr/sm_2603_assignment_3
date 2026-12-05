@@ -1,11 +1,14 @@
 [gd_scene format=3 uid="uid://csqodsoivrc64"]
 
+[ext_resource type="Script" uid="uid://c0b2bdyo3ate0" path="res://scripts/platform.gd" id="1_ba0x2"]
+
 [sub_resource type="QuadMesh" id="QuadMesh_y6lve"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hfiaj"]
 size = Vector2(140, 21)
 
-[node name="platform" type="StaticBody2D" unique_id=66886124]
+[node name="platform" type="Node2D" unique_id=1687114973]
+script = ExtResource("1_ba0x2")
 metadata/_edit_group_ = true
 
 [node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=95678838]
@@ -14,6 +17,14 @@ position = Vector2(70, 10.500001)
 scale = Vector2(139.99998, 21.000002)
 mesh = SubResource("QuadMesh_y6lve")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1797415556]
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=793274178]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1797415556]
 position = Vector2(70, 10.5)
 shape = SubResource("RectangleShape2D_hfiaj")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=1443770646]
+position = Vector2(70, 10)
+rect = Rect2(-70, -10, 140, 21)
+
+[connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]
