@@ -6,7 +6,7 @@
 [ext_resource type="AudioStream" uid="uid://dsi84wt88qopy" path="res://assets/audio/END.mp3" id="4_kq7b2"]
 [ext_resource type="AudioStream" uid="uid://bldhqsgp3xxq3" path="res://assets/audio/FLASH.mp3" id="5_02gw7"]
 [ext_resource type="AudioStream" uid="uid://y51m2c1ol21o" path="res://assets/audio/JUMP.mp3" id="5_kq7b2"]
-[ext_resource type="AudioStream" uid="uid://dtfwx0splcmuj" path="res://assets/audio/RUN.wav" id="5_njtn3"]
+[ext_resource type="AudioStream" uid="uid://crod2hc084od5" path="res://assets/audio/RUN.mp3" id="5_ujhup"]
 [ext_resource type="AudioStream" uid="uid://bhin6wclspltn" path="res://assets/audio/WARNING.mp3" id="7_kq7b2"]
 
 [node name="AudioManager" type="Node" unique_id=1606691829]
@@ -17,7 +17,7 @@ bgm_library = Dictionary[int, AudioStream]({
 3: ExtResource("4_kq7b2")
 })
 sfx_library = Dictionary[int, AudioStream]({
-0: ExtResource("5_njtn3"),
+0: ExtResource("5_ujhup"),
 1: ExtResource("5_kq7b2"),
 2: ExtResource("5_02gw7"),
 3: ExtResource("7_kq7b2")
