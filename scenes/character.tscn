@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://de16hdky4caxi"]
 
 [ext_resource type="Script" uid="uid://jtxix0vwb14k" path="res://scripts/character.gd" id="1_rkhd4"]
-[ext_resource type="PackedScene" uid="uid://c42sk4dnvu57w" path="res://assets/bunny/bunny_visual.tscn" id="2_bunny"]
+[ext_resource type="PackedScene" uid="uid://c42sk4dnvu57w" path="res://scenes/bunny_visual.tscn" id="2_bunny"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_lrhn5"]
 radius = 5.0

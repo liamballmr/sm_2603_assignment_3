@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://dwq3bhu24ptjx"]
 
 [ext_resource type="Script" uid="uid://d74aasvims60" path="res://scripts/fog.gd" id="1_e072f"]
-[ext_resource type="Shader" uid="uid://bubk04pk815ea" path="res://assets/fog.gdshader" id="1_ntoob"]
+[ext_resource type="Shader" uid="uid://bubk04pk815ea" path="res://scripts/shaders/fog.gdshader" id="1_ntoob"]
 
 [sub_resource type="Gradient" id="Gradient_e072f"]
 
@@ -30,12 +30,10 @@ fog_rect = NodePath("CanvasLayer/ColorRect")
 
 [node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=1509182635]
 material = SubResource("ShaderMaterial_4kxuq")
-custom_minimum_size = Vector2(820, 0)
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = 591.0
-offset_right = -589.0
 grow_horizontal = 2
 grow_vertical = 2
 size_flags_vertical = 3
+mouse_filter = 2

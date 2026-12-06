@@ -70,6 +70,8 @@ func _on_area_2d_body_entered(body: Node2D) -> void:
 		
 	if body is CharacterBody2D or body.name == "character":
 		Global.hp -= 1
+		if body.has_method("play_hurt_effect"):
+			body.play_hurt_effect()
 		if body.has_method("take_damage"):
 			body.take_damage()
 		elif body.has_method("die"):

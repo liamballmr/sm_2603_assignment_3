@@ -34,6 +34,7 @@ func _process(delta: float) -> void:
 
 
 func start_game() -> void:
+	Global.reset_run()
 	survival_time = 0.0
 	is_game_active = true
 	Global.speed = base_speed

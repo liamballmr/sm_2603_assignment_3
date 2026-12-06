@@ -13,7 +13,9 @@
 [ext_resource type="PackedScene" uid="uid://dtpn6rw6g1u53" path="res://scenes/thorn.tscn" id="10_trceg"]
 [ext_resource type="PackedScene" uid="uid://dkodr0ci63bv8" path="res://scenes/rock.tscn" id="12_eb6dy"]
 
-[sub_resource type="QuadMesh" id="QuadMesh_gbb06"]
+[ext_resource type="PackedScene" path="res://scenes/dream_background.tscn" id="13_background"]
+
+[ext_resource type="PackedScene" path="res://scenes/hp_hud.tscn" id="14_hp_hud"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_y6lve"]
 size = Vector2(349, 648)
@@ -27,6 +29,10 @@ spawn_timer = NodePath("obstacle_timer")
 speedup_timer = NodePath("speedup_timer")
 disaster_generator = NodePath("DisasterGenerator")
 disaster_timer = NodePath("disaster_timer")
+
+[node name="DreamBackground" parent="." instance=ExtResource("13_background")]
+
+[node name="HPHud" parent="." instance=ExtResource("14_hp_hud")]
 
 [node name="character" parent="." unique_id=396257846 instance=ExtResource("1_o5qli")]
 z_index = 1
@@ -61,11 +67,6 @@ collision_layer = 4
 collision_mask = 11
 metadata/_edit_group_ = true
 
-[node name="MeshInstance2D" type="MeshInstance2D" parent="WallLeft" unique_id=939183588]
-modulate = Color(0, 0, 0, 1)
-scale = Vector2(349, 648)
-mesh = SubResource("QuadMesh_gbb06")
-
 [node name="CollisionShape2D" type="CollisionShape2D" parent="WallLeft" unique_id=1048112130]
 shape = SubResource("RectangleShape2D_y6lve")
 
@@ -75,11 +76,6 @@ position = Vector2(995.5, 324)
 collision_layer = 4
 collision_mask = 11
 metadata/_edit_group_ = true
-
-[node name="MeshInstance2D" type="MeshInstance2D" parent="WallRight" unique_id=1283946187]
-modulate = Color(0, 0, 0, 1)
-scale = Vector2(349, 648)
-mesh = SubResource("QuadMesh_gbb06")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="WallRight" unique_id=1784025457]
 shape = SubResource("RectangleShape2D_y6lve")

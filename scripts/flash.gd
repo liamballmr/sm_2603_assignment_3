@@ -6,7 +6,7 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	if not $Timer.is_stopped():
 		var ratio: float = $Timer.time_left / maxf($Timer.wait_time, 0.001)
-		$CanvasLayer/Sprite2D.modulate = Color(1.0, 1.0, 1.0, ratio)
+		$CanvasLayer/ScreenFlash.modulate = Color(1.0, 1.0, 1.0, ratio)
 		
 
 

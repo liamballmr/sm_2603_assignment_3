@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://c42sk4dnvu57w"]
 
-[ext_resource type="SpriteFrames" path="res://assets/bunny/bunny_frames.tres" id="1_wbvhh"]
-[ext_resource type="Script" path="res://assets/bunny/bunny_visual.gd" id="2_tadwn"]
+[ext_resource type="SpriteFrames" uid="uid://ddyc7tufbeacn" path="res://assets/bunny/bunny_frames.tres" id="1_wbvhh"]
+[ext_resource type="Script" uid="uid://dwi1wehq22y4d" path="res://scripts/bunny_visual.gd" id="2_tadwn"]
 
 [node name="BunnyVisual" type="AnimatedSprite2D" unique_id=442253562]
 texture_filter = 1

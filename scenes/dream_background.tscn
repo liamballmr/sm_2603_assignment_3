@@ -1,0 +1,43 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/dream_background.gd" id="1"]
+[ext_resource type="Shader" path="res://scripts/shaders/dream_background.gdshader" id="2"]
+
+[sub_resource type="ShaderMaterial" id="Material"]
+resource_local_to_scene = true
+shader = ExtResource("2")
+
+[node name="DreamBackground" type="CanvasLayer"]
+layer = -5
+script = ExtResource("1")
+
+[node name="Screen" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Artwork" type="ColorRect" parent="Screen"]
+material = SubResource("Material")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="PhaseName" type="Label" parent="Screen/Artwork"]
+layout_mode = 0
+anchor_left = 0.294
+anchor_right = 0.294
+offset_left = 18.0
+offset_top = 16.0
+theme_override_colors/font_color = Color(1, 0.96, 0.91, 1)
+theme_override_colors/font_outline_color = Color(0.15, 0.11, 0.26, 0.9)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 25
+text = "Phase 1"
