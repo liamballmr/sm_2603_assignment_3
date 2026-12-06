@@ -4,7 +4,7 @@ extends CharacterBody2D
 @export var speed: float = 300.0
 @export var gravity: float = 2400.0   
 @export var max_y: float = 1000.0
-@export var jump_force: float = 680.0
+@export var jump_force: float = 800.0
 
 
 func _physics_process(delta: float) -> void:
