@@ -2,7 +2,7 @@ extends CharacterBody2D
 @export var speed = 300
 @export var gravity = 40
 @export var max_y = 1000
-@export var jump_force = 680
+@export var jump_force = 800
 
 func _physics_process(delta: float) -> void:
 	if !is_on_floor():
