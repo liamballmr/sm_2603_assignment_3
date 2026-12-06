@@ -15,20 +15,25 @@ script = ExtResource("1_sugp2")
 [node name="character" parent="." unique_id=396257846 instance=ExtResource("1_o5qli")]
 position = Vector2(470, 289)
 
-[node name="platform" parent="." unique_id=1687114973 instance=ExtResource("2_0wfyh")]
+[node name="platform1" parent="." unique_id=1687114973 instance=ExtResource("2_0wfyh")]
 position = Vector2(394, 355)
+dif_coe = 1.0
 
 [node name="platform2" parent="." unique_id=479375162 instance=ExtResource("2_0wfyh")]
 position = Vector2(618, 490)
+dif_coe = 1.5
 
 [node name="platform3" parent="." unique_id=993407136 instance=ExtResource("2_0wfyh")]
 position = Vector2(615, 218)
+dif_coe = 3.0
 
 [node name="platform4" parent="." unique_id=941760198 instance=ExtResource("2_0wfyh")]
 position = Vector2(431, 78)
+dif_coe = 4.5
 
 [node name="platform5" parent="." unique_id=1383160506 instance=ExtResource("2_0wfyh")]
 position = Vector2(452, 654)
+dif_coe = 6.0
 
 [node name="WallLeft" type="StaticBody2D" parent="." unique_id=660107545]
 position = Vector2(166, 325)

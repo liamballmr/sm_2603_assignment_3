@@ -1,5 +1,7 @@
 extends Node2D
 
+@export var dif_coe:float #difficulty coefficient
+
 func _ready() -> void:
 	pass
 
