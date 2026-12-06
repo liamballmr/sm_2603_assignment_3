@@ -13,7 +13,8 @@ config_version=5
 config/name="sm2603_assignment3"
 run/main_scene="res://scenes/start_screen.tscn"
 config/features=PackedStringArray("4.7", "Forward Plus")
-config/icon="res://assets/icon.svg"
+boot_splash/image="uid://ceq1asjkp5xod"
+config/icon="uid://cu5bvw2hjh8aw"
 
 [audio]
 
@@ -29,7 +30,9 @@ Audio="*uid://panmdcmrvvah"
 
 window/size/viewport_width=1980
 window/size/viewport_height=1080
+window/size/mode=3
 window/stretch/mode="canvas_items"
+mouse_cursor/custom_image="uid://cu5bvw2hjh8aw"
 
 [input]
 

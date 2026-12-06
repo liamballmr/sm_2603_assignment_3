@@ -12,6 +12,7 @@ enum SFX {
 	JUMP,
 	FLASH,
 	WARNING,
+	HIT,
 }
 
 @export var bgm_library: Dictionary[BGM, AudioStream] = {}

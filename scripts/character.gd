@@ -17,6 +17,7 @@ func play_hurt_effect() -> void:
 	hurt_tween = create_tween()
 	hurt_tween.tween_interval(0.1)
 	hurt_tween.tween_property(bunny_visual, "modulate", normal_tint, 0.3)
+	AudioManager.sfx_play(AudioManager.SFX.HIT)
 
 
 

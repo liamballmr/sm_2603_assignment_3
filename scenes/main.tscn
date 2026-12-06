@@ -12,9 +12,7 @@
 [ext_resource type="PackedScene" uid="uid://c7ryq4kqmtlfp" path="res://scenes/net.tscn" id="9_eb6dy"]
 [ext_resource type="PackedScene" uid="uid://dtpn6rw6g1u53" path="res://scenes/thorn.tscn" id="10_trceg"]
 [ext_resource type="PackedScene" uid="uid://dkodr0ci63bv8" path="res://scenes/rock.tscn" id="12_eb6dy"]
-
 [ext_resource type="PackedScene" path="res://scenes/dream_background.tscn" id="13_background"]
-
 [ext_resource type="PackedScene" path="res://scenes/hp_hud.tscn" id="14_hp_hud"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_y6lve"]
@@ -30,9 +28,9 @@ speedup_timer = NodePath("speedup_timer")
 disaster_generator = NodePath("DisasterGenerator")
 disaster_timer = NodePath("disaster_timer")
 
-[node name="DreamBackground" parent="." instance=ExtResource("13_background")]
+[node name="DreamBackground" parent="." unique_id=821316317 instance=ExtResource("13_background")]
 
-[node name="HPHud" parent="." instance=ExtResource("14_hp_hud")]
+[node name="HPHud" parent="." unique_id=1591103258 instance=ExtResource("14_hp_hud")]
 
 [node name="character" parent="." unique_id=396257846 instance=ExtResource("1_o5qli")]
 z_index = 1

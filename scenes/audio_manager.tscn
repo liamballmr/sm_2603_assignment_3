@@ -8,6 +8,7 @@
 [ext_resource type="AudioStream" uid="uid://y51m2c1ol21o" path="res://assets/audio/JUMP.mp3" id="5_kq7b2"]
 [ext_resource type="AudioStream" uid="uid://crod2hc084od5" path="res://assets/audio/RUN.mp3" id="5_ujhup"]
 [ext_resource type="AudioStream" uid="uid://bhin6wclspltn" path="res://assets/audio/WARNING.mp3" id="7_kq7b2"]
+[ext_resource type="AudioStream" uid="uid://dinq7o8rl8er5" path="res://assets/audio/HIT.mp3" id="9_ujhup"]
 
 [node name="AudioManager" type="Node" unique_id=1606691829]
 script = ExtResource("1_8qd8g")
@@ -20,5 +21,6 @@ sfx_library = Dictionary[int, AudioStream]({
 0: ExtResource("5_ujhup"),
 1: ExtResource("5_kq7b2"),
 2: ExtResource("5_02gw7"),
-3: ExtResource("7_kq7b2")
+3: ExtResource("7_kq7b2"),
+4: ExtResource("9_ujhup")
 })
