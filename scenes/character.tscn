@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://de16hdky4caxi"]
 
-[ext_resource type="Texture2D" uid="uid://cxvya1ohx5yja" path="res://assets/icon.svg" id="1_agfs1"]
+[ext_resource type="PackedScene" path="res://assets/bunny/bunny_visual.tscn" id="2_bunny"]
 [ext_resource type="Script" uid="uid://jtxix0vwb14k" path="res://scripts/character.gd" id="1_rkhd4"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_y6lve"]
@@ -11,9 +11,7 @@ position = Vector2(0, -30)
 script = ExtResource("1_rkhd4")
 metadata/_edit_group_ = true
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1684942751]
-scale = Vector2(0.4765625, 0.4765625)
-texture = ExtResource("1_agfs1")
+[node name="BunnyVisual" parent="." instance=ExtResource("2_bunny")]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=890325959]
 shape = SubResource("RectangleShape2D_y6lve")

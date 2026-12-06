@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cjx3edoa5xeco" path="res://scripts/moving_platform.gd" id="1_ms375"]
 
-[sub_resource type="QuadMesh" id="QuadMesh_1tdcd"]
+[ext_resource type="Texture2D" path="res://assets/platforms/platforms/moving_cloud_neutral.png" id="2_art"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_mb26n"]
 size = Vector2(140, 21)
@@ -10,11 +10,12 @@ size = Vector2(140, 21)
 [node name="moving_platform" type="Node2D" unique_id=1866781639]
 script = ExtResource("1_ms375")
 
-[node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=246881079]
-modulate = Color(0.66834253, 0.32195148, 0.921574, 1)
-position = Vector2(70, 10.500001)
-scale = Vector2(139.99998, 21.000002)
-mesh = SubResource("QuadMesh_1tdcd")
+[node name="PlatformArt0" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(0.0, -3.7058823529411766)
+scale = Vector2(1.4583333333333333, 1.2352941176470589)
+texture = ExtResource("2_art")
+centered = false
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1187972334]
 

@@ -21,8 +21,10 @@ Global="*uid://bgoej6pepmk0r"
 
 [display]
 
+window/size/viewport_width=1980
+window/size/viewport_height=1080
 window/stretch/mode="canvas_items"
-window/stretch/aspect="expand"
+window/stretch/aspect="keep"
 
 [input]
 

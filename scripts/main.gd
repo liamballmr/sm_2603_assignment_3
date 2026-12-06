@@ -25,7 +25,8 @@ func _ready() -> void:
 
 	super._ready()
 	
-	screen_size = get_viewport_rect().size
+	# Spawn coordinates use this scaled scene's local space.
+	screen_size = get_viewport_rect().size / global_scale
 	Global.speed = base_speed
 	_sync_spawn_timer()
 

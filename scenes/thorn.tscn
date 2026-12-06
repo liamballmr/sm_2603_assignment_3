@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://c33hjl0prt2v7" path="res://scripts/thorn.gd" id="1_ss7ns"]
 
-[sub_resource type="QuadMesh" id="QuadMesh_rjqd1"]
+[ext_resource type="Texture2D" path="res://assets/platforms/platforms/hazard_cloud.png" id="2_art"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ss7ns"]
 size = Vector2(140, 21)
@@ -14,11 +14,33 @@ size = Vector2(140, 2)
 script = ExtResource("1_ss7ns")
 metadata/_edit_group_ = true
 
-[node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=928034822]
-modulate = Color(0.83189476, 0, 0.06649083, 1)
-position = Vector2(70, 10.500001)
-scale = Vector2(139.99998, 21.000002)
-mesh = SubResource("QuadMesh_rjqd1")
+[node name="PlatformArt0" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(0.0, -8.166666666666668)
+scale = Vector2(1.09375, 1.1666666666666667)
+texture = ExtResource("2_art")
+centered = false
+
+[node name="PlatformArt1" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(35.0, -8.166666666666668)
+scale = Vector2(1.09375, 1.1666666666666667)
+texture = ExtResource("2_art")
+centered = false
+
+[node name="PlatformArt2" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(70.0, -8.166666666666668)
+scale = Vector2(1.09375, 1.1666666666666667)
+texture = ExtResource("2_art")
+centered = false
+
+[node name="PlatformArt3" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(105.0, -8.166666666666668)
+scale = Vector2(1.09375, 1.1666666666666667)
+texture = ExtResource("2_art")
+centered = false
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1951521732]
 
