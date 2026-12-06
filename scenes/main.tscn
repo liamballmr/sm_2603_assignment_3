@@ -55,7 +55,7 @@ position = Vector2(452, 654)
 dif_coe = 6.0
 
 [node name="WallLeft" type="StaticBody2D" parent="." unique_id=660107545]
-z_index = 10
+z_index = 40
 position = Vector2(156.5, 324)
 collision_layer = 4
 collision_mask = 11
@@ -70,7 +70,7 @@ mesh = SubResource("QuadMesh_gbb06")
 shape = SubResource("RectangleShape2D_y6lve")
 
 [node name="WallRight" type="StaticBody2D" parent="." unique_id=706191743]
-z_index = 10
+z_index = 40
 position = Vector2(995.5, 324)
 collision_layer = 4
 collision_mask = 11

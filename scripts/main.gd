@@ -8,7 +8,7 @@ extends Node2D
 @export_group("Disaster References")
 @export var disaster_generator: DisasterGenerator
 @export var disaster_timer: Timer
-@export var disaster_interval_range := Vector2(1, 2)
+@export var disaster_interval_range := Vector2(5, 20)
 
 @export_group("Game Pacing")
 @export var base_speed: float = 150.0     
@@ -23,9 +23,9 @@ var is_game_active: bool = false
 
 
 func _ready() -> void:
-	# 保留局部縮放空間的螢幕尺寸計算，確保樓梯生成在底部邊緣
 	screen_size = get_viewport_rect().size / global_scale
 	start_game()
+	AudioManager.bgm_play(AudioManager.BGM.GAME)
 
 
 func _process(delta: float) -> void:
