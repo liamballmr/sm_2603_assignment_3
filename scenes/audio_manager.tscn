@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://8di1aqgcq2dy"]
+
+[ext_resource type="Script" uid="uid://panmdcmrvvah" path="res://scripts/Audio.gd" id="1_8qd8g"]
+
+[node name="AudioManager" type="Node" unique_id=1606691829]
+script = ExtResource("1_8qd8g")
+bgm_library = Dictionary[int, AudioStream]({
+1: null,
+2: null,
+3: null
+})
+sfx_library = Dictionary[int, AudioStream]({
+0: null,
+1: null,
+2: null
+})

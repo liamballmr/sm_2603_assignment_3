@@ -1,20 +1,23 @@
 [gd_scene format=3 uid="uid://de16hdky4caxi"]
 
-[ext_resource type="PackedScene" path="res://assets/bunny/bunny_visual.tscn" id="2_bunny"]
 [ext_resource type="Script" uid="uid://jtxix0vwb14k" path="res://scripts/character.gd" id="1_rkhd4"]
+[ext_resource type="PackedScene" uid="uid://c42sk4dnvu57w" path="res://assets/bunny/bunny_visual.tscn" id="2_bunny"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_y6lve"]
-size = Vector2(60, 60)
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_lrhn5"]
+radius = 5.0
+height = 24.0
 
 [node name="character" type="CharacterBody2D" unique_id=396257846]
 position = Vector2(0, -30)
 script = ExtResource("1_rkhd4")
 metadata/_edit_group_ = true
 
-[node name="BunnyVisual" parent="." instance=ExtResource("2_bunny")]
+[node name="BunnyVisual" parent="." unique_id=1344683695 instance=ExtResource("2_bunny")]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=890325959]
-shape = SubResource("RectangleShape2D_y6lve")
+position = Vector2(4, 25)
+rotation = -1.5707964
+shape = SubResource("CapsuleShape2D_lrhn5")
 
 [node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=622704592]
 

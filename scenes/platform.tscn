@@ -1,8 +1,7 @@
 [gd_scene format=3 uid="uid://csqodsoivrc64"]
 
 [ext_resource type="Script" uid="uid://c0b2bdyo3ate0" path="res://scripts/platform.gd" id="1_ba0x2"]
-
-[ext_resource type="Texture2D" path="res://assets/platforms/platforms/normal_cloud.png" id="2_art"]
+[ext_resource type="Texture2D" uid="uid://cf1u84wrv72iq" path="res://assets/platforms/platforms/normal_cloud.png" id="2_art"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hfiaj"]
 size = Vector2(140, 21)
@@ -11,14 +10,17 @@ size = Vector2(140, 21)
 script = ExtResource("1_ba0x2")
 metadata/_edit_group_ = true
 
-[node name="PlatformArt0" type="Sprite2D" parent="."]
+[node name="PlatformArt0" type="Sprite2D" parent="." unique_id=1613053841]
 texture_filter = 1
-position = Vector2(0.0, -3.7058823529411766)
-scale = Vector2(1.4583333333333333, 1.2352941176470589)
+position = Vector2(0, -3.7058823)
+scale = Vector2(1.4583334, 1.2352941)
 texture = ExtResource("2_art")
 centered = false
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=793274178]
+z_index = 1
+collision_layer = 2
+collision_mask = 9
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1797415556]
 position = Vector2(70, 10.5)

@@ -7,12 +7,15 @@
 [node name="Flash" type="Node2D" unique_id=1687827592]
 script = ExtResource("1_ywdqv")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=409218538]
-position = Vector2(576, 324)
-scale = Vector2(1149.5, 644.5)
-texture = SubResource("CanvasTexture_4kxuq")
-
 [node name="Timer" type="Timer" parent="." unique_id=1522574038]
 autostart = true
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1548513010]
+layer = 10
+
+[node name="Sprite2D" type="Sprite2D" parent="CanvasLayer" unique_id=409218538]
+position = Vector2(960, 540)
+scale = Vector2(1926.237, 1080)
+texture = SubResource("CanvasTexture_4kxuq")
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

@@ -1,8 +1,7 @@
 [gd_scene format=3 uid="uid://dtpn6rw6g1u53"]
 
 [ext_resource type="Script" uid="uid://c33hjl0prt2v7" path="res://scripts/thorn.gd" id="1_ss7ns"]
-
-[ext_resource type="Texture2D" path="res://assets/platforms/platforms/hazard_cloud.png" id="2_art"]
+[ext_resource type="Texture2D" uid="uid://x6xf6tbuoc17" path="res://assets/platforms/platforms/hazard_cloud.png" id="2_art"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ss7ns"]
 size = Vector2(140, 21)
@@ -14,31 +13,31 @@ size = Vector2(140, 2)
 script = ExtResource("1_ss7ns")
 metadata/_edit_group_ = true
 
-[node name="PlatformArt0" type="Sprite2D" parent="."]
+[node name="PlatformArt0" type="Sprite2D" parent="." unique_id=1791099555]
 texture_filter = 1
-position = Vector2(0.0, -8.166666666666668)
-scale = Vector2(1.09375, 1.1666666666666667)
+position = Vector2(0, -8.166667)
+scale = Vector2(1.09375, 1.1666666)
 texture = ExtResource("2_art")
 centered = false
 
-[node name="PlatformArt1" type="Sprite2D" parent="."]
+[node name="PlatformArt1" type="Sprite2D" parent="." unique_id=440908551]
 texture_filter = 1
-position = Vector2(35.0, -8.166666666666668)
-scale = Vector2(1.09375, 1.1666666666666667)
+position = Vector2(35, -8.166667)
+scale = Vector2(1.09375, 1.1666666)
 texture = ExtResource("2_art")
 centered = false
 
-[node name="PlatformArt2" type="Sprite2D" parent="."]
+[node name="PlatformArt2" type="Sprite2D" parent="." unique_id=1596583081]
 texture_filter = 1
-position = Vector2(70.0, -8.166666666666668)
-scale = Vector2(1.09375, 1.1666666666666667)
+position = Vector2(70, -8.166667)
+scale = Vector2(1.09375, 1.1666666)
 texture = ExtResource("2_art")
 centered = false
 
-[node name="PlatformArt3" type="Sprite2D" parent="."]
+[node name="PlatformArt3" type="Sprite2D" parent="." unique_id=621114191]
 texture_filter = 1
-position = Vector2(105.0, -8.166666666666668)
-scale = Vector2(1.09375, 1.1666666666666667)
+position = Vector2(105, -8.166667)
+scale = Vector2(1.09375, 1.1666666)
 texture = ExtResource("2_art")
 centered = false
 

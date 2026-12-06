@@ -8,7 +8,7 @@ extends Node2D
 @export_group("Disaster References")
 @export var disaster_generator: DisasterGenerator
 @export var disaster_timer: Timer
-@export var disaster_interval_range := Vector2(25, 40)
+@export var disaster_interval_range := Vector2(1, 2)
 
 @export_group("Game Pacing")
 @export var base_speed: float = 150.0     
@@ -23,24 +23,9 @@ var is_game_active: bool = false
 
 
 func _ready() -> void:
-<<<<<<< Updated upstream
-	scene_normal = platform
-	scene_bounce = slime
-	scene_conveyor = moving_platform
-	scene_fragile = net
-	scene_spike = thorn
-	
-
-	super._ready()
-	
-	# Spawn coordinates use this scaled scene's local space.
+	# 保留局部縮放空間的螢幕尺寸計算，確保樓梯生成在底部邊緣
 	screen_size = get_viewport_rect().size / global_scale
-	Global.speed = base_speed
-	_sync_spawn_timer()
-=======
-	screen_size = get_viewport_rect().size
 	start_game()
->>>>>>> Stashed changes
 
 
 func _process(delta: float) -> void:
@@ -99,16 +84,18 @@ func _on_speedup_timer_timeout() -> void:
 func _sync_spawn_timer() -> void:
 	if spawn_timer != null and Global.speed > 0.0:
 		spawn_timer.wait_time = vertical_gap / Global.speed
-		
+
+
 func _on_disaster_timer_timeout() -> void:
 	if not is_game_active or disaster_generator == null:
 		return
-		
-	var spawn_pos := Vector2.ZERO
+
+	var spawn_pos := Vector2(randf_range(spawn_x_range.x, spawn_x_range.y), 0.0)
 	disaster_generator.spawn_random_disaster(spawn_pos)
-	
+
 	_schedule_next_disaster()
-	
+
+
 func _schedule_next_disaster() -> void:
 	if disaster_timer != null:
 		disaster_timer.wait_time = randf_range(disaster_interval_range.x, disaster_interval_range.y)

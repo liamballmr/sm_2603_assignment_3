@@ -18,13 +18,16 @@ class DisasterConfig:
 @export_group("Disaster Scenes")
 @export var scene_flash: PackedScene
 @export var scene_fog: PackedScene      # 新增：迷霧場景
+@export var scene_rock: PackedScene
 
 @export_group("Disaster Weights & Durations")
-@export var weight_flash: float = 3.3
+@export var weight_flash: float = 33.3
 @export var duration_flash: float = 3.0
 
-@export var weight_fog: float = 3.3    # 新增：迷霧出現權重
+@export var weight_fog: float = 33.3    # 新增：迷霧出現權重
 @export var duration_fog: float = 8.0   # 新增：迷霧持續秒數（含淡入淡出）
+
+@export var weight_rock: float = 33.3
 
 @export_group("Spawn Settings")
 @export var prevent_repeat: bool = true
@@ -42,7 +45,8 @@ func _ready() -> void:
 func _init_disasters() -> void:
 	_disasters = [
 		DisasterConfig.new(1, "Flash", weight_flash, duration_flash, scene_flash),
-		DisasterConfig.new(2, "Fog", weight_fog, duration_fog, scene_fog) # 註冊進抽選池
+		DisasterConfig.new(2, "Fog", weight_fog, duration_fog, scene_fog), 
+		DisasterConfig.new(2, "Rock", weight_rock, 1, scene_rock)
 	]
 
 
