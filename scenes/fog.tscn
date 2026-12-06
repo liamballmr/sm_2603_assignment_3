@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://dwq3bhu24ptjx"]
+
+[ext_resource type="Script" uid="uid://d74aasvims60" path="res://scenes/fog.gd" id="1_e072f"]
+[ext_resource type="Shader" uid="uid://bubk04pk815ea" path="res://fog.gdshader" id="1_ntoob"]
+
+[sub_resource type="Gradient" id="Gradient_e072f"]
+offsets = PackedFloat32Array(0.2972973, 0.8378378, 1)
+colors = PackedColorArray(0, 0, 0, 1, 0.3918919, 0.3918919, 0.3918919, 1, 1, 1, 1, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_rcyji"]
+gradient = SubResource("Gradient_e072f")
+fill_to = Vector2(0, 1)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_4kxuq"]
+shader = ExtResource("1_ntoob")
+shader_parameter/color = Color(1, 1, 1, 1)
+shader_parameter/OCTAVES = 4
+shader_parameter/enable_pixelation = true
+shader_parameter/pixelation_amount = 200
+shader_parameter/fog_mask = SubResource("GradientTexture2D_rcyji")
+shader_parameter/fog_direction = Vector2(1, 1)
+shader_parameter/scroll_noise_tex = false
+shader_parameter/noise_scroll_direction = Vector2(1, 0)
+shader_parameter/fog_density = 5.0
+
+[node name="Fog" type="Node2D" unique_id=1283306582 node_paths=PackedStringArray("fog_rect")]
+z_index = 10
+script = ExtResource("1_e072f")
+fog_rect = NodePath("CanvasLayer/ColorRect")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=954057787]
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=1509182635]
+material = SubResource("ShaderMaterial_4kxuq")
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -288.0
+offset_right = 288.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.85, 1)
+pivot_offset = Vector2(288, 0)
+pivot_offset_ratio = Vector2(0, 0.5)
+size_flags_vertical = 3

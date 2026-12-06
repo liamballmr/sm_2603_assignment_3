@@ -3,19 +3,37 @@
 [ext_resource type="PackedScene" uid="uid://de16hdky4caxi" path="res://scenes/character.tscn" id="1_o5qli"]
 [ext_resource type="Script" uid="uid://xct3vdq2i7mf" path="res://scripts/main.gd" id="1_sugp2"]
 [ext_resource type="PackedScene" uid="uid://csqodsoivrc64" path="res://scenes/platform.tscn" id="2_0wfyh"]
+[ext_resource type="Script" uid="uid://cse43boop4nfh" path="res://scripts/DisasterGenerator.gd" id="4_jyhfs"]
+[ext_resource type="PackedScene" uid="uid://c038pfkcyqut4" path="res://scenes/flash.tscn" id="5_tbgi4"]
+[ext_resource type="Script" uid="uid://b8nbwi7rlr557" path="res://scripts/StairGenerator.gd" id="6_tefeu"]
+[ext_resource type="PackedScene" uid="uid://dwq3bhu24ptjx" path="res://scenes/fog.tscn" id="6_ya4ey"]
+[ext_resource type="PackedScene" uid="uid://q76tigloqytq" path="res://scenes/slime.tscn" id="7_choun"]
+[ext_resource type="PackedScene" uid="uid://d3831uf12fhm0" path="res://scenes/moving_platform.tscn" id="8_ya4ey"]
+[ext_resource type="PackedScene" uid="uid://c7ryq4kqmtlfp" path="res://scenes/net.tscn" id="9_eb6dy"]
+[ext_resource type="PackedScene" uid="uid://dtpn6rw6g1u53" path="res://scenes/thorn.tscn" id="10_trceg"]
 
 [sub_resource type="QuadMesh" id="QuadMesh_gbb06"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_y6lve"]
 size = Vector2(349, 648)
 
+<<<<<<< Updated upstream
 [node name="Main" type="Node2D" unique_id=174599162]
 position = Vector2(30, 0)
 scale = Vector2(1.6666667, 1.6666667)
+=======
+[node name="Main" type="Node2D" unique_id=174599162 node_paths=PackedStringArray("stair_generator", "spawn_timer", "speedup_timer", "disaster_generator", "disaster_timer")]
+>>>>>>> Stashed changes
 script = ExtResource("1_sugp2")
+stair_generator = NodePath("StairGenerator")
+spawn_timer = NodePath("obstacle_timer")
+speedup_timer = NodePath("speedup_timer")
+disaster_generator = NodePath("DisasterGenerator")
+disaster_timer = NodePath("disater_timer")
 
 [node name="character" parent="." unique_id=396257846 instance=ExtResource("1_o5qli")]
 position = Vector2(470, 289)
+scale = Vector2(0.5, 0.5)
 
 [node name="platform1" parent="." unique_id=1687114973 instance=ExtResource("2_0wfyh")]
 position = Vector2(394, 355)
@@ -61,6 +79,19 @@ mesh = SubResource("QuadMesh_gbb06")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="WallRight" unique_id=1784025457]
 shape = SubResource("RectangleShape2D_y6lve")
 
+[node name="DisasterGenerator" type="Node2D" parent="." unique_id=1325876257]
+script = ExtResource("4_jyhfs")
+scene_flash = ExtResource("5_tbgi4")
+scene_fog = ExtResource("6_ya4ey")
+
+[node name="StairGenerator" type="Node2D" parent="." unique_id=784461036]
+script = ExtResource("6_tefeu")
+platform_scene = ExtResource("2_0wfyh")
+slime_scene = ExtResource("7_choun")
+moving_platform_scene = ExtResource("8_ya4ey")
+net_scene = ExtResource("9_eb6dy")
+thorn_scene = ExtResource("10_trceg")
+
 [node name="obstacle_timer" type="Timer" parent="." unique_id=1994414922]
 wait_time = 0.95
 autostart = true
@@ -69,5 +100,13 @@ autostart = true
 wait_time = 10.0
 autostart = true
 
-[connection signal="timeout" from="obstacle_timer" to="." method="_on_timer_timeout"]
+[node name="disater_timer" type="Timer" parent="." unique_id=982056485]
+wait_time = 30.0
+one_shot = true
+
+[node name="Fog" parent="." unique_id=1283306582 instance=ExtResource("6_ya4ey")]
+position = Vector2(573, 516)
+
+[connection signal="timeout" from="obstacle_timer" to="." method="_on_spawn_timer_timeout"]
 [connection signal="timeout" from="speedup_timer" to="." method="_on_speedup_timer_timeout"]
+[connection signal="timeout" from="disater_timer" to="." method="_on_disaster_timer_timeout"]
